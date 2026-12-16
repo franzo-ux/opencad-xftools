@@ -17,7 +17,7 @@ jobs:
             library: opencad_point_numbering.dll
             asset: opencad.point_numbering-windows-x86_64.dll
           # OpenCADStudio publishes Apple Silicon desktop builds.
-          - os: macos-14
+          - os: macos-15
             library: libopencad_point_numbering.dylib
             asset: opencad.point_numbering-macos-aarch64.dylib
           - os: ubuntu-latest
