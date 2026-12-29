@@ -1,13 +1,13 @@
 [plugin]
 id = "opencad.point_numbering"
 name = "xfTools"
-version = "0.3.7"
+version = "0.3.8"
 description = "Place incrementing labels by clicking points in the drawing."
 author = "CAD Tools"
 license = "GPL-3.0-only"
 
 [opencad]
-api_version = 66
+api_version = 108
 ribbon_order = 60
 command_prefixes = ["PNUM", "PDFREFS", "TFRAME"]
 xdata_apps = []

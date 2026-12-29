@@ -976,6 +976,18 @@ mod tests {
         dictionary, Document, Object, Stream,
     };
     use std::time::{SystemTime, UNIX_EPOCH};
+
+    #[test]
+    fn plugin_manifest_api_version_matches_dependency() {
+        let declared = include_str!("../plugin.toml")
+            .lines()
+            .find_map(|line| line.strip_prefix("api_version = "))
+            .expect("plugin.toml must declare api_version")
+            .parse::<u32>()
+            .expect("api_version must be an integer");
+        assert_eq!(declared, ocs_plugin_api::manifest::API_VERSION);
+    }
+
     #[test]
     fn command_sets_numbering_values() {
         let mut settings = Settings::default();

@@ -1,6 +1,6 @@
 [package]
 name = "opencad-point-numbering"
-version = "0.3.7"
+version = "0.3.8"
 edition = "2021"
 description = "Interactive point numbering for OpenCADStudio."
 license = "GPL-3.0-only"
@@ -10,4 +10,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 lopdf = "0.45.0"
-ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", rev = "ea0f51e65c546198bba333c95afff016d5f1866f", features = ["host"] }
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", rev = "ee68090f69da8216cb73d8d25d8a2f1caef09f03", features = ["host"] }

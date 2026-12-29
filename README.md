@@ -9,7 +9,7 @@ An [OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio) plugin that pl
 
 ## Install
 
-This plugin is built for OpenCADStudio `v2026.51` and Rust `1.99.1`.
+The source targets OpenCADStudio `v2026.53` and Rust `1.99.1`. Published releases may target an earlier OpenCADStudio version; check their release notes before installing.
 
 ### Windows release
 
